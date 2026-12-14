@@ -1,0 +1,32 @@
+{
+  "run_id": "49390448280",
+  "mode": "check",
+  "ref": "refs/heads/main",
+  "commit": "c0bd316c5f0c68489797d846b061f8ad76cdc1a5",
+  "status": "fail",
+  "counts": {
+    "critical": 6,
+    "high": 8,
+    "medium": 1,
+    "low": 1,
+    "info": 12
+  },
+  "blocking_fingerprints": [
+    "01dd113fb417781bef8aa81a0cad5b73c002f89362a27078b9af07c87ec8618b",
+    "036cdca1354a2cf00fe4d3884d5c4986776732b19a13a855b753cf1c35a14063",
+    "6363c2c3a21e1a43d13fc437ecffb8774dc53ed9a0a55c949947778766310db9",
+    "6b63713ac5bb688da271945ea2e75da9e81c0d49a7042eae33a00bcc7d1a4a07",
+    "746bb381d73899c666d7a45b6e93f7b86940bf9f7b4e8caa189c27e0a01a2997",
+    "75079c96fca68cd11fd66d96d42ac635c9beb537b1822ff95211775f4afd7fde",
+    "8b30af49947042525501e2f2fb656cf32f6a7e6fa6331fcd39394b234921bf5a",
+    "916d4c8d5603061fbb021df9ffe9584353665a3ff10834cd3a2e0bcf04c6cec6",
+    "a9434b7a57c078b735a79db58402893b91250fc2b84134ca22682e4631e1e5f2",
+    "aaaf7389486d35e357aac02fbe9ebdadda612a303e82eb219086331526b2ff24",
+    "c15ed2d68d06b794508df3d3ece0e95270f250028aca8c7f87369451b1c4a1a9",
+    "c6c2847a248a2c9fef5f3dc10ccd68ebf1d461cec094efd07de1fea477ff78b9",
+    "d451bbbda231dd541ee8af54873646da2d21418711eb497f8047de3fd0e1a8f5",
+    "d9fa24dbfda298db131c428093faef53d51539251b2038af3662464fe4c59785"
+  ],
+  "iteration": 0,
+  "issue": null
+}
